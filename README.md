@@ -45,19 +45,6 @@ The **STHQA dataset** is publicly available and can be accessed through the foll
 
 This dataset offers a comprehensive benchmark for future research on quality assessment methods tailored for animated talking heads, especially in the context of stylized digital humans. It provides an essential resource for improving both subjective and objective evaluations of speech-driven animation in digital entertainment.
 
-## Citation
-
-```
-@inproceedings{wen2026perceptual,
-  title={Perceptual Quality Assessment for Stylized Talking Heads},
-  author={Wen, Farong and Zhang, Yuhang and Cao, Yuqin and Zhou, Yingjie and Wang, Ziying and Xu, Yu and Xue, Yuanhao and Cao, Jiezhang and Wang, Yu and Zhou, Yu and others},
-  booktitle={ICASSP 2026-2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
-  pages={8732--8736},
-  year={2026},
-  organization={IEEE}
-}
-```
-
 ## Licensing
 
 Our original code and documentation are licensed under the MIT License.
@@ -79,6 +66,18 @@ attribution or downstream licensing requirements.
 
 See [DATA_LICENSE.md](https://github.com/FarongWen/STHQA/blob/main/DATA_LICENSE.md) for scope and upstream-source information.
 
+## Citation
+
+```
+@inproceedings{wen2026perceptual,
+  title={Perceptual Quality Assessment for Stylized Talking Heads},
+  author={Wen, Farong and Zhang, Yuhang and Cao, Yuqin and Zhou, Yingjie and Wang, Ziying and Xu, Yu and Xue, Yuanhao and Cao, Jiezhang and Wang, Yu and Zhou, Yu and others},
+  booktitle={ICASSP 2026-2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={8732--8736},
+  year={2026},
+  organization={IEEE}
+}
+```
 ---
 
 Feel free to make adjustments to match the exact format or further specifics from the original content!
