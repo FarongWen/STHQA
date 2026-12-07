@@ -39,9 +39,30 @@ A large-scale subjective study was conducted, where 45 human evaluators (23 men 
 
 ### Release Information:
 
-The **STHQA dataset** is publicly available and can be accessed through the following [BaiduDisk](https://github.com/FarongWen/STHQA) after the paper is accepted.
+The **STHQA dataset** is publicly available and can be accessed through the following [BaiduDisk](https://pan.baidu.com/s/1677OAM6Fdkl_4H1LTiyoZg?pwd=thqa).
 
 This dataset offers a comprehensive benchmark for future research on quality assessment methods tailored for animated talking heads, especially in the context of stylized digital humans. It provides an essential resource for improving both subjective and objective evaluations of speech-driven animation in digital entertainment.
+
+## Licensing
+
+Our original code and documentation are licensed under the MIT License.
+
+Our original annotations, dataset organization, and other original
+dataset contributions are licensed under CC BY 4.0, solely to the
+extent that we hold the relevant rights.
+
+Third-party images, audio, and third-party components of derived
+media remain subject to their respective licenses and permissions.
+These materials are not relicensed under MIT or CC BY 4.0 by this
+repository.
+
+For rights we control, we impose no additional non-commercial-use
+restriction on model training, fine-tuning, or commercialization of
+trained models. Users must independently verify that the applicable
+upstream permissions cover their intended use and comply with any
+attribution or downstream licensing requirements.
+
+See DATA_LICENSE.md for scope and upstream-source information.
 
 ---
 
