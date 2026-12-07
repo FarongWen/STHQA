@@ -62,7 +62,7 @@ trained models. Users must independently verify that the applicable
 upstream permissions cover their intended use and comply with any
 attribution or downstream licensing requirements.
 
-See DATA_LICENSE.md for scope and upstream-source information.
+See [DATA_LICENSE.md](https://github.com/FarongWen/STHQA/blob/main/DATA_LICENSE.md) for scope and upstream-source information.
 
 ---
 
